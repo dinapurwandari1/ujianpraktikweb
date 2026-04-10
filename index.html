@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Healthy Care</h1>
+    <p>Solusi Kesehatan Anda</p>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#daftar">Daftar</a>
+</nav>
+
+<main>
+
+<section id="layanan">
+    <h2>Layanan Unggulan</h2>
+    <div class="flex-box">
+        <div class="box">Pemeriksaan Umum</div>
+        <div class="box">Konsultasi Online</div>
+        <div class="box">Imunisasi</div>
+    </div>
+</section>
+
+<section id="daftar">
+    <h2>Form Pendaftaran</h2>
+    <form id="formData">
+
+        <input type="text" id="nama" placeholder="Nama Lengkap">
+        <small class="error"></small>
+
+        <input type="email" id="email" placeholder="Email">
+        <small class="error"></small>
+
+        <input type="password" id="password" placeholder="Password">
+        <small class="error"></small>
+
+        <input type="number" id="umur" placeholder="Umur">
+        <small class="error"></small>
+
+        <select id="jk">
+            <option value="">Jenis Kelamin</option>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+        </select>
+        <small class="error"></small>
+
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<section>
+    <h2>Data Layanan</h2>
+    <input type="text" id="inputData" placeholder="Tambah data">
+    <button onclick="tambah()">Tambah</button>
+
+    <ul id="output"></ul>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 HealthyCare</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

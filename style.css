@@ -1,0 +1,141 @@
+body {
+    font-family: Verdana;
+    margin: 0;
+   background: linear-gradient(to right, #739fe8, #FFF3E0);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #aec5e6, #b8c1d5);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* NAV */
+nav {
+    background: #c1cad8;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTION */
+section {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* FLEXBOX */
+.flex-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    width: 180px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select {
+    margin: 7px 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #608acd;
+    border: none;
+    padding: 10px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #608acd;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #608acd;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .flex-box {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* LIST LAYANAN */
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  background: rgb(255, 255, 255);
+  padding: 10px 15px;
+  border-radius: 8px;
+  width: 300px;
+}
+
+/* TOMBOL HAPUS */
+li button {
+  margin-left: 15px;
+  background: #b50c0c;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+/* INPUT + BUTTON ATAS */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
